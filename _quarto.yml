@@ -2,7 +2,8 @@ project:
   type: website
   output-dir: docs          # GitHub Pages will serve this folder
   resources:
-    - resume.pdf            
+    - resume.pdf 
+    - .nojekyll           
 
 website:
   title: "Evan Blizzard"
