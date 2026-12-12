@@ -1,0 +1,39 @@
+---
+title: "UGraduate: Undergraduate Retention Explorer"
+description: "An interactive R Shiny app for exploring and benchmarking undergraduate retention with IPEDS data."
+date: 2026-05-01
+image: thumbnail.png
+categories: [R, Shiny, Higher Education, Regression]
+---
+
+[Live app](https://evan-blizzard.shinyapps.io/UGraduate/)
+
+![Retention modeling page on UGraduate](thumbnail.png)
+
+## The question
+
+Which colleges keep their students, and how does a given school compare to
+schools like it?
+
+## The data
+
+Federal IPEDS data on U.S. colleges and universities, including retention
+rates and institutional characteristics.
+
+## What we built
+
+A team project with Natalie Cope and Myles Nwatu for STAT 413/613 (Data Science) at
+American University. The app includes:
+
+- **Peer benchmarking:** pick a school and the app finds its most similar
+  peers using Euclidean distance on standardized characteristics
+- **Retention modeling:** OLS regression on what predicts retention, with
+  plain-language interpretation of each significant predictor
+- **Interactive visualizations** for exploring retention across schools
+
+## Try it
+
+<iframe src="https://evan-blizzard.shinyapps.io/UGraduate/" width="100%" height="700" style="border:none;"></iframe>
+
+The free hosting tier can take a minute to wake up. If the app above is
+blank, use the link at the top.

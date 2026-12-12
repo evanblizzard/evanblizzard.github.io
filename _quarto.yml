@@ -1,0 +1,42 @@
+project:
+  type: website
+  output-dir: docs          # GitHub Pages will serve this folder
+  resources:
+    - resume.pdf            
+
+website:
+  title: "Evan Blizzard"
+  site-url: "https://evanblizzard.github.io"
+  description: "Data science projects and background of Evan Blizzard, M.S. Data Science student at UVA."
+  favicon: images/favicon.png
+  open-graph: true          
+  page-navigation: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Projects
+      - href: resume.qmd
+        text: Resume
+    right:
+      - icon: github
+        href: https://github.com/evanblizzard
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/evan-blizz-uva27/
+        aria-label: LinkedIn
+      - icon: envelope
+        href: mailto:evanblizzard52@gmail.com
+        aria-label: Email
+  page-footer:
+    center: "© 2026 Evan Blizzard"
+
+format:
+  html:
+    theme: cosmo
+    dark: darkly
+    css: styles.css
+    toc: false
+
+

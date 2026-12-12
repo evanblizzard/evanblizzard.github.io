@@ -1,0 +1,49 @@
+---
+title: "MLS Housing Market Analytics"
+description: "A Python pipeline and Tableau dashboards built on California MLS listing and sales data during my IDX Exchange internship."
+date: 2026-08-01
+image: thumbnail.png
+categories: [Python, Tableau, Real Estate, Geospatial]
+---
+
+![Tableau dashboard: top brokerages and agents by sales volume, with ZIP-code heat maps of sales and prices.](thumbnail.png){fig-alt="Dashboard ranking the top brokerages and listing agents by sales volume, with a toggle to switch metrics, and heat maps showing where homes are selling and where prices are highest across California ZIP codes."}
+
+## The question
+
+How are California housing markets behaving, and how do prices, list-to-sale
+ratios, and mortgage rates move together? This was a 12-week MLS analytics
+program during my Data Analyst internship at IDX Exchange, a real estate
+technology company.
+
+## The data
+
+- MLS listing and closed-sale records for California counties, pulled from
+  the CoreLogic Trestle API
+- Weekly 30-year mortgage rates from FRED (MORTGAGE30US), joined to sales by
+  month
+- School district boundaries, matched to properties with a spatial join
+
+## What I did
+
+- Built a Python (pandas) pipeline covering data cleaning, feature
+  engineering, and IQR-based outlier detection
+- Engineered market metrics such as close-to-list and close-to-original-list
+  price ratios
+- Matched each property to its school district with GeoPandas
+- Built Tableau dashboards to explore prices and market trends
+
+## A bug worth mentioning
+
+While checking outputs, I noticed two price-ratio metrics that should differ
+were coming out identical. Both were being calculated as close price over
+original list price, with no protection against dividing by zero. I fixed
+the formulas, added guards, and found that the program handbook described
+the metrics the same wrong way, so I drafted corrected definitions for the
+team.
+
+## What I learned
+
+Most problems were in the data, not the code. Dates changed type when files
+were saved and reloaded, and mislabeled map projections made spatial joins
+silently wrong. I now check row counts after every merge, plot distributions
+for odd values, and look for gaps over time before trusting a result.

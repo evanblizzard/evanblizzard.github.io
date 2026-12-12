@@ -1,0 +1,163 @@
+[
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Download PDF"
+  },
+  {
+    "objectID": "projects/ugraduate/index.html",
+    "href": "projects/ugraduate/index.html",
+    "title": "UGraduate: Undergraduate Retention Explorer",
+    "section": "",
+    "text": "Live app"
+  },
+  {
+    "objectID": "projects/ugraduate/index.html#the-question",
+    "href": "projects/ugraduate/index.html#the-question",
+    "title": "UGraduate: Undergraduate Retention Explorer",
+    "section": "The question",
+    "text": "The question\nWhich colleges keep their students, and how does a given school compare to schools like it?"
+  },
+  {
+    "objectID": "projects/ugraduate/index.html#the-data",
+    "href": "projects/ugraduate/index.html#the-data",
+    "title": "UGraduate: Undergraduate Retention Explorer",
+    "section": "The data",
+    "text": "The data\nFederal IPEDS data on U.S. colleges and universities, including retention rates and institutional characteristics."
+  },
+  {
+    "objectID": "projects/ugraduate/index.html#what-we-built",
+    "href": "projects/ugraduate/index.html#what-we-built",
+    "title": "UGraduate: Undergraduate Retention Explorer",
+    "section": "What we built",
+    "text": "What we built\nA team project with Natalie Cope and Myles Nwatu for STAT 413/613 (Data Science) at American University. The app includes:\n\nPeer benchmarking: pick a school and the app finds its most similar peers using Euclidean distance on standardized characteristics\nRetention modeling: OLS regression on what predicts retention, with plain-language interpretation of each significant predictor\nInteractive visualizations for exploring retention across schools"
+  },
+  {
+    "objectID": "projects/ugraduate/index.html#try-it",
+    "href": "projects/ugraduate/index.html#try-it",
+    "title": "UGraduate: Undergraduate Retention Explorer",
+    "section": "Try it",
+    "text": "Try it\n\n\nThe free hosting tier can take a minute to wake up. If the app above is blank, use the link at the top."
+  },
+  {
+    "objectID": "projects/bill-prediction/index.html",
+    "href": "projects/bill-prediction/index.html",
+    "title": "Predicting Congressional Bill Outcomes",
+    "section": "",
+    "text": "Live app · Code on GitHub"
+  },
+  {
+    "objectID": "projects/bill-prediction/index.html#the-question",
+    "href": "projects/bill-prediction/index.html#the-question",
+    "title": "Predicting Congressional Bill Outcomes",
+    "section": "The question",
+    "text": "The question\nOn the day a bill is introduced, can we predict whether it will die, pass one chamber, or become law? Most bills die, so this is hard."
+  },
+  {
+    "objectID": "projects/bill-prediction/index.html#the-data",
+    "href": "projects/bill-prediction/index.html#the-data",
+    "title": "Predicting Congressional Bill Outcomes",
+    "section": "The data",
+    "text": "The data\n118,179 bills from the 109th to 118th Congresses, built from govinfo.gov bill-status files, Voteview ideology scores, and Center for Effective Lawmaking data."
+  },
+  {
+    "objectID": "projects/bill-prediction/index.html#what-i-did",
+    "href": "projects/bill-prediction/index.html#what-i-did",
+    "title": "Predicting Congressional Bill Outcomes",
+    "section": "What I did",
+    "text": "What I did\nThis was a four-person team project for DS 6021 (Intro to Predictive Modeling) at UVA. My part:\n\nBuilt the data pipeline that parses the government XML files, labels each bill’s outcome, and joins the three sources\nPerformed exploratory data analysis\nBuilt and tuned the random forest and gradient boosting models\nRan the final test on the held-out 118th Congress"
+  },
+  {
+    "objectID": "projects/bill-prediction/index.html#results",
+    "href": "projects/bill-prediction/index.html#results",
+    "title": "Predicting Congressional Bill Outcomes",
+    "section": "Results",
+    "text": "Results\nThe random forest scored a macro-F1 of 0.494 on a Congress it never saw. Of the 100 bills it ranked most likely to become law, 61 did."
+  },
+  {
+    "objectID": "projects/bill-prediction/index.html#what-id-do-differently",
+    "href": "projects/bill-prediction/index.html#what-id-do-differently",
+    "title": "Predicting Congressional Bill Outcomes",
+    "section": "What I’d do differently",
+    "text": "What I’d do differently\nIncorporate more features, especially from the full text of the bill rather than just the titles."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Evan Blizzard",
+    "section": "",
+    "text": "I’m a first-year M.S. in Data Science student at the University of Virginia (Class of 2028). I have a strong interest in data science, machine learning, and sustainability. I’m looking for a Summer 2027 data science internship."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Evan Blizzard",
+    "section": "Education",
+    "text": "Education\nUniversity of Virginia, M.S. in Data Science | 2026 to 2027\nAmerican University, B.A. in Data Science and Political Science | 2023-2026"
+  },
+  {
+    "objectID": "index.html#experience",
+    "href": "index.html#experience",
+    "title": "Evan Blizzard",
+    "section": "Experience",
+    "text": "Experience\nData Analyst Intern, IDX Exchange\nSustainability Intern, American University Office of Sustainability | 2025 to 2026"
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Evan Blizzard",
+    "section": "Skills",
+    "text": "Skills\nPython (pandas, scikit-learn, GeoPandas) · R (tidyverse, Shiny, Quarto) · Tableau · Streamlit · Git/GitHub · Stata · SQL (basic)"
+  },
+  {
+    "objectID": "projects/idx-mls-analytics/index.html",
+    "href": "projects/idx-mls-analytics/index.html",
+    "title": "MLS Housing Market Analytics",
+    "section": "",
+    "text": "Tableau dashboard: top brokerages and agents by sales volume, with ZIP-code heat maps of sales and prices."
+  },
+  {
+    "objectID": "projects/idx-mls-analytics/index.html#the-question",
+    "href": "projects/idx-mls-analytics/index.html#the-question",
+    "title": "MLS Housing Market Analytics",
+    "section": "The question",
+    "text": "The question\nHow are California housing markets behaving, and how do prices, list-to-sale ratios, and mortgage rates move together? This was a 12-week MLS analytics program during my Data Analyst internship at IDX Exchange, a real estate technology company."
+  },
+  {
+    "objectID": "projects/idx-mls-analytics/index.html#the-data",
+    "href": "projects/idx-mls-analytics/index.html#the-data",
+    "title": "MLS Housing Market Analytics",
+    "section": "The data",
+    "text": "The data\n\nMLS listing and closed-sale records for California counties, pulled from the CoreLogic Trestle API\nWeekly 30-year mortgage rates from FRED (MORTGAGE30US), joined to sales by month\nSchool district boundaries, matched to properties with a spatial join"
+  },
+  {
+    "objectID": "projects/idx-mls-analytics/index.html#what-i-did",
+    "href": "projects/idx-mls-analytics/index.html#what-i-did",
+    "title": "MLS Housing Market Analytics",
+    "section": "What I did",
+    "text": "What I did\n\nBuilt a Python (pandas) pipeline covering data cleaning, feature engineering, and IQR-based outlier detection\nEngineered market metrics such as close-to-list and close-to-original-list price ratios\nMatched each property to its school district with GeoPandas\nBuilt Tableau dashboards to explore prices and market trends"
+  },
+  {
+    "objectID": "projects/idx-mls-analytics/index.html#a-bug-worth-mentioning",
+    "href": "projects/idx-mls-analytics/index.html#a-bug-worth-mentioning",
+    "title": "MLS Housing Market Analytics",
+    "section": "A bug worth mentioning",
+    "text": "A bug worth mentioning\nWhile checking outputs, I noticed two price-ratio metrics that should differ were coming out identical. Both were being calculated as close price over original list price, with no protection against dividing by zero. I fixed the formulas, added guards, and found that the program handbook described the metrics the same wrong way, so I drafted corrected definitions for the team."
+  },
+  {
+    "objectID": "projects/idx-mls-analytics/index.html#what-i-learned",
+    "href": "projects/idx-mls-analytics/index.html#what-i-learned",
+    "title": "MLS Housing Market Analytics",
+    "section": "What I learned",
+    "text": "What I learned\nMost problems were in the data, not the code. Dates changed type when files were saved and reloaded, and mislabeled map projections made spatial joins silently wrong. I now check row counts after every merge, plot distributions for odd values, and look for gaps over time before trusting a result."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Predicting Congressional Bill Outcomes\n\n\n\nPython\n\nMachine Learning\n\nPolicy\n\n\n\nCan you tell on day one whether a bill will die, pass one chamber, or become law?\n\n\n\n\n\n\n\n\n\n\n\n\nMLS Housing Market Analytics\n\n\n\nPython\n\nTableau\n\nReal Estate\n\nGeospatial\n\n\n\nA Python pipeline and Tableau dashboards built on California MLS listing and sales data during my IDX Exchange internship.\n\n\n\n\n\n\n\n\n\n\n\n\nUGraduate: Undergraduate Retention Explorer\n\n\n\nR\n\nShiny\n\nHigher Education\n\nRegression\n\n\n\nAn interactive R Shiny app for exploring and benchmarking undergraduate retention with IPEDS data.\n\n\n\n\n\nNo matching items"
+  }
+]

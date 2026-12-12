@@ -1,0 +1,42 @@
+---
+title: "Evan Blizzard"
+subtitle: "M.S. Data Science, University of Virginia"
+image: images/headshot.png
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/evanblizzard
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/evan-blizz-uva27/
+    - icon: envelope
+      text: Email
+      href: mailto:evanblizzard52@gmail.com
+    - icon: file-earmark-text
+      text: Resume
+      href: resume.pdf
+---
+
+I'm a first-year M.S. in Data Science student at the University of Virginia
+(Class of 2028). I have a strong interest in data science, machine learning, and sustainability. I'm looking for a Summer 2027 data science internship.
+
+## Education
+
+**University of Virginia**, M.S. in Data Science | 2026 to 2027
+
+**American University**, B.A. in Data Science and Political Science | 2023-2026
+
+## Experience
+
+**Data Analyst Intern**, IDX Exchange
+
+**Sustainability Intern**, American University Office of Sustainability | 2025 to 2026
+
+## Skills
+
+Python (pandas, scikit-learn, GeoPandas) · R (tidyverse, Shiny, Quarto) ·
+Tableau · Streamlit · Git/GitHub · Stata · SQL (basic)

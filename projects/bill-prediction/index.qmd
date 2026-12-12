@@ -1,0 +1,43 @@
+---
+title: "Predicting Congressional Bill Outcomes"
+description: "Can you tell on day one whether a bill will die, pass one chamber, or become law?"
+date: 2026-12-06
+image: thumbnail.png
+categories: [Python, Machine Learning, Policy]
+---
+
+[Live app](https://billpredict.streamlit.app) ·
+[Code on GitHub](https://github.com/evanblizzard/ds_6021_final_project)
+
+![Screenshot of App Homepage](thumbnail.png)
+
+## The question
+
+On the day a bill is introduced, can we predict whether it will die,
+pass one chamber, or become law? Most bills die, so this is hard.
+
+## The data
+
+118,179 bills from the 109th to 118th Congresses, built from govinfo.gov
+bill-status files, Voteview ideology scores, and Center for Effective
+Lawmaking data.
+
+## What I did
+
+This was a four-person team project for DS 6021 (Intro to Predictive Modeling) at UVA. My part:
+
+- Built the data pipeline that parses the government XML files, labels
+  each bill's outcome, and joins the three sources
+- Performed exploratory data analysis
+- Built and tuned the random forest and gradient
+  boosting models
+- Ran the final test on the held-out 118th Congress
+
+## Results
+
+The random forest scored a macro-F1 of 0.494 on a Congress it never saw.
+Of the 100 bills it ranked most likely to become law, 61 did.
+
+## What I'd do differently
+
+Incorporate more features, especially from the full text of the bill rather than just the titles. 
