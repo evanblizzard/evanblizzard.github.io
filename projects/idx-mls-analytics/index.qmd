@@ -4,6 +4,7 @@ description: "A Python pipeline and Tableau dashboards built on California MLS l
 date: 2026-08-01
 image: thumbnail.png
 categories: [Python, Tableau, Real Estate, Geospatial]
+[Interactive Tableau dashboard](https://public.tableau.com/app/profile/evan.blizzard/vizzes)
 ---
 
 ![Tableau dashboard: top brokerages and agents by sales volume, with ZIP-code heat maps of sales and prices.](thumbnail.png){fig-alt="Dashboard ranking the top brokerages and listing agents by sales volume, with a toggle to switch metrics, and heat maps showing where homes are selling and where prices are highest across California ZIP codes."}
